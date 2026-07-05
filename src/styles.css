@@ -15581,3 +15581,549 @@ select {
     transform: translate(-50%, -50%) !important;
   }
 }
+
+/* v29 requested visual fixes: stronger menu blur, clean calendar weekdays, angled umbrella rain, mobile month fill, hourly night icons */
+.favorites-popover,
+.city-suggestions,
+.custom-select-menu,
+.date-picker-popover {
+  background:
+    linear-gradient(180deg, rgba(127, 143, 209, 0.98), rgba(62, 79, 148, 0.97)),
+    rgba(49, 64, 128, 0.98) !important;
+  border-color: rgba(232, 239, 255, 0.24) !important;
+  box-shadow:
+    0 26px 72px rgba(0, 7, 30, 0.42),
+    inset 0 1px 0 rgba(255,255,255,0.20) !important;
+  backdrop-filter: blur(30px) saturate(150%) brightness(0.96) !important;
+  -webkit-backdrop-filter: blur(30px) saturate(150%) brightness(0.96) !important;
+}
+
+.month-modal-backdrop,
+.map-modal-backdrop,
+.month-calendar-modal .month-modal-backdrop {
+  background: rgba(7, 11, 30, 0.58) !important;
+  backdrop-filter: blur(24px) saturate(126%) brightness(0.80) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(126%) brightness(0.80) !important;
+}
+
+.month-calendar-card,
+.map-modal-card {
+  background:
+    linear-gradient(180deg, rgba(124, 142, 209, 0.92), rgba(63, 80, 150, 0.90)),
+    rgba(50, 65, 130, 0.94) !important;
+  backdrop-filter: blur(26px) saturate(145%) brightness(0.98) !important;
+  -webkit-backdrop-filter: blur(26px) saturate(145%) brightness(0.98) !important;
+}
+
+.month-weekdays,
+.date-picker-weekdays {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.13) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.month-weekdays span,
+.date-picker-weekdays span {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.card-title-icon-precip {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cg fill='rgba(255,255,255,0.88)'%3E%3Cpath d='M6.45 2.15c0 1.12-.72 1.9-.72 2.58a.72.72 0 1 0 1.44 0c0-.68-.72-1.46-.72-2.58Z' transform='rotate(24 6.45 3.85)'/%3E%3Cpath d='M11.55 1.25c0 1.28-.84 2.14-.84 2.9a.84.84 0 1 0 1.68 0c0-.76-.84-1.62-.84-2.9Z' transform='rotate(24 11.55 3.35)'/%3E%3Cpath d='M16.85 2.35c0 1.08-.70 1.84-.70 2.48a.70.70 0 1 0 1.40 0c0-.64-.70-1.40-.70-2.48Z' transform='rotate(24 16.85 4.00)'/%3E%3C/g%3E%3Cpath d='M4.8 13.9a7.2 7.2 0 0 1 14.4 0H4.8Z' stroke='rgba(255,255,255,0.86)' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M12 13.9v5.0' stroke='rgba(255,255,255,0.86)' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M12 18.9c0 1.32.92 2.18 2.24 2.18' stroke='rgba(255,255,255,0.68)' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") !important;
+}
+
+.weather-symbol .rain,
+.month-day-cell > .weather-symbol > .rain,
+.month-calendar-legend .weather-symbol > .rain {
+  transform: rotate(24deg) !important;
+  transform-origin: 50% 10% !important;
+}
+
+.weather-symbol .rain-1,
+.month-day-cell > .weather-symbol > .rain-1,
+.month-calendar-legend .weather-symbol > .rain-1 {
+  left: 27% !important;
+  top: 71% !important;
+}
+
+.weather-symbol .rain-2,
+.month-day-cell > .weather-symbol > .rain-2,
+.month-calendar-legend .weather-symbol > .rain-2 {
+  left: 48% !important;
+  top: 74% !important;
+}
+
+.weather-symbol .rain-3,
+.month-day-cell > .weather-symbol > .rain-3,
+.month-calendar-legend .weather-symbol > .rain-3 {
+  left: 69% !important;
+  top: 71% !important;
+}
+
+.icon-drizzle .rain,
+.icon-rain .rain,
+.icon-thunder .rain,
+.month-day-cell > .icon-drizzle > .rain,
+.month-day-cell > .icon-rain > .rain,
+.month-day-cell > .icon-thunder > .rain,
+.month-calendar-legend .icon-drizzle > .rain,
+.month-calendar-legend .icon-rain > .rain,
+.month-calendar-legend .icon-thunder > .rain {
+  animation: iconRainAngleV29 0.84s ease-in-out infinite alternate !important;
+}
+
+@keyframes iconRainAngleV29 {
+  from { translate: -3px -2px; opacity: 0.98; }
+  to { translate: 5px 7px; opacity: 0.72; }
+}
+
+.hour-chip .icon-moon > .moon,
+.hour-chip .icon-partly-night > .moon {
+  width: 35% !important;
+  height: 35% !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  box-shadow: -5px 2px 0 0 rgba(255, 255, 255, 0.96) !important;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.38)) !important;
+}
+
+.hour-chip .icon-moon > .moon {
+  left: 44% !important;
+  top: 43% !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+.hour-chip .icon-moon > .moon::before {
+  content: "" !important;
+  position: absolute !important;
+  right: -46% !important;
+  top: -20% !important;
+  width: 34% !important;
+  height: 34% !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  clip-path: polygon(50% 0, 62% 34%, 98% 34%, 68% 55%, 80% 92%, 50% 71%, 20% 92%, 32% 55%, 2% 34%, 38% 34%) !important;
+}
+
+.hour-chip .icon-moon > .moon::after {
+  content: "" !important;
+  position: absolute !important;
+  right: -64% !important;
+  top: 27% !important;
+  width: 15% !important;
+  height: 15% !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.88) !important;
+}
+
+.hour-chip .icon-partly-night > .moon {
+  left: 18% !important;
+  top: 22% !important;
+  z-index: 1 !important;
+  transform: none !important;
+}
+
+.hour-chip .icon-partly-night > .moon::before,
+.hour-chip .icon-partly-night > .moon::after {
+  content: none !important;
+}
+
+.hour-chip .icon-partly-night > .cloud-front {
+  z-index: 2 !important;
+}
+
+@media (max-width: 760px) {
+  .favorites-popover,
+  .city-suggestions,
+  .custom-select-menu,
+  .date-picker-popover {
+    background:
+      linear-gradient(180deg, rgba(127, 143, 209, 0.985), rgba(62, 79, 148, 0.975)),
+      rgba(49, 64, 128, 0.985) !important;
+    backdrop-filter: blur(28px) saturate(145%) brightness(0.96) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(145%) brightness(0.96) !important;
+  }
+
+  .month-modal-backdrop,
+  .map-modal-backdrop,
+  .month-calendar-modal .month-modal-backdrop {
+    background: rgba(7, 11, 30, 0.60) !important;
+    backdrop-filter: blur(22px) saturate(122%) brightness(0.82) !important;
+    -webkit-backdrop-filter: blur(22px) saturate(122%) brightness(0.82) !important;
+  }
+
+  .month-calendar-panel,
+  .month-calendar-panel .month-calendar-grid,
+  .month-calendar-panel .month-calendar-legend {
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+  .month-calendar-panel {
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08) !important;
+  }
+}
+
+/* v29b: requested corrections for moon stars, weekday labels and static rain icons */
+.month-weekdays,
+.date-picker-weekdays {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.month-weekdays span,
+.date-picker-weekdays span {
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.weather-symbol.icon-moon > .moon,
+.hour-chip .weather-symbol.icon-moon > .moon,
+.month-day-cell > .weather-symbol.icon-moon > .moon,
+.month-calendar-legend .weather-symbol.icon-moon > .moon {
+  left: 48% !important;
+  top: 43% !important;
+  width: 34% !important;
+  height: 34% !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  box-shadow: -6px 2px 0 0 rgba(255, 255, 255, 0.96) !important;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.38)) !important;
+  transform: translate(-50%, -50%) !important;
+}
+
+.weather-symbol.icon-moon > .moon::before,
+.hour-chip .weather-symbol.icon-moon > .moon::before,
+.month-day-cell > .weather-symbol.icon-moon > .moon::before,
+.month-calendar-legend .weather-symbol.icon-moon > .moon::before {
+  content: "" !important;
+  position: absolute !important;
+  right: -14% !important;
+  top: -12% !important;
+  width: 31% !important;
+  height: 31% !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  clip-path: polygon(50% 0, 62% 34%, 98% 34%, 68% 55%, 80% 92%, 50% 71%, 20% 92%, 32% 55%, 2% 34%, 38% 34%) !important;
+}
+
+.weather-symbol.icon-moon > .moon::after,
+.hour-chip .weather-symbol.icon-moon > .moon::after,
+.month-day-cell > .weather-symbol.icon-moon > .moon::after,
+.month-calendar-legend .weather-symbol.icon-moon > .moon::after {
+  content: "" !important;
+  position: absolute !important;
+  right: -24% !important;
+  top: 24% !important;
+  width: 14% !important;
+  height: 14% !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.88) !important;
+}
+
+.weather-symbol.icon-partly-night > .moon,
+.hour-chip .weather-symbol.icon-partly-night > .moon,
+.month-day-cell > .weather-symbol.icon-partly-night > .moon,
+.month-calendar-legend .weather-symbol.icon-partly-night > .moon {
+  left: 18% !important;
+  top: 22% !important;
+  width: 35% !important;
+  height: 35% !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  box-shadow: -5px 2px 0 0 rgba(255, 255, 255, 0.96) !important;
+  filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.34)) !important;
+  transform: none !important;
+  z-index: 1 !important;
+}
+
+.weather-symbol.icon-partly-night > .moon::before,
+.weather-symbol.icon-partly-night > .moon::after {
+  content: none !important;
+}
+
+.weather-symbol.icon-partly-night > .cloud-front {
+  z-index: 2 !important;
+}
+
+.icon-drizzle .rain,
+.icon-rain .rain,
+.icon-thunder .rain,
+.month-day-cell > .icon-drizzle > .rain,
+.month-day-cell > .icon-rain > .rain,
+.month-day-cell > .icon-thunder > .rain,
+.month-calendar-legend .icon-drizzle > .rain,
+.month-calendar-legend .icon-rain > .rain,
+.month-calendar-legend .icon-thunder > .rain {
+  animation: none !important;
+  translate: none !important;
+}
+
+/* v29c: mobile moon weight, filled month grid frame and right-focused mobile backgrounds */
+.month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.045)),
+    rgba(71, 91, 160, 0.42) !important;
+  background-clip: padding-box !important;
+  overflow: hidden !important;
+}
+
+.month-calendar-panel .month-calendar-grid {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.038), rgba(255,255,255,0.026)),
+    rgba(71, 91, 160, 0.24) !important;
+}
+
+@media (max-width: 760px) {
+  .month-day-cell > .weather-symbol.icon-moon > .moon {
+    width: 33% !important;
+    height: 33% !important;
+    box-shadow: -3.4px 1.2px 0 0 rgba(255, 255, 255, 0.96) !important;
+  }
+
+  .month-day-cell > .weather-symbol.icon-moon > .moon::before {
+    right: -16% !important;
+    top: -13% !important;
+  }
+
+  .month-day-cell > .weather-symbol.icon-moon > .moon::after {
+    right: -27% !important;
+    top: 24% !important;
+  }
+
+  .month-calendar-panel,
+  .month-calendar-panel .month-calendar-grid {
+    background:
+      linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.044)),
+      rgba(71, 91, 160, 0.44) !important;
+  }
+
+  .month-calendar-panel .month-calendar-legend {
+    background: rgba(255,255,255,0.038) !important;
+  }
+
+  .weather-app.rich-bg {
+    --bg-photo-position: 78% center;
+  }
+
+  .weather-app.bg-day.bg-clear,
+  .weather-app.bg-day.bg-partly,
+  .weather-app.bg-day.bg-thunder,
+  .weather-app.bg-day.bg-snow,
+  .weather-app.bg-dawn.bg-clear,
+  .weather-app.bg-dawn.bg-partly,
+  .weather-app.bg-dawn.bg-cloudy,
+  .weather-app.bg-dawn.bg-fog,
+  .weather-app.bg-dawn.bg-thunder,
+  .weather-app.bg-dawn.bg-snow,
+  .weather-app.bg-sunset.bg-clear,
+  .weather-app.bg-sunset.bg-partly,
+  .weather-app.bg-sunset.bg-cloudy,
+  .weather-app.bg-sunset.bg-fog,
+  .weather-app.bg-sunset.bg-thunder,
+  .weather-app.bg-sunset.bg-snow,
+  .weather-app.bg-night.bg-clear,
+  .weather-app.bg-night.bg-partly,
+  .weather-app.bg-night.bg-cloudy,
+  .weather-app.bg-night.bg-fog,
+  .weather-app.bg-night.bg-drizzle,
+  .weather-app.bg-night.bg-rain,
+  .weather-app.bg-night.bg-heavy-rain,
+  .weather-app.bg-night.bg-thunder,
+  .weather-app.bg-night.bg-snow {
+    --bg-photo-position: 82% center;
+  }
+
+  .weather-app.bg-day.bg-cloudy,
+  .weather-app.bg-day.bg-fog,
+  .weather-app.bg-day.bg-drizzle,
+  .weather-app.bg-day.bg-rain,
+  .weather-app.bg-day.bg-heavy-rain,
+  .weather-app.bg-dawn.bg-drizzle,
+  .weather-app.bg-dawn.bg-rain,
+  .weather-app.bg-dawn.bg-heavy-rain,
+  .weather-app.bg-sunset.bg-drizzle,
+  .weather-app.bg-sunset.bg-rain,
+  .weather-app.bg-sunset.bg-heavy-rain {
+    --bg-photo-position: 72% center;
+  }
+}
+
+/* v29d: four-point moon stars, thin mobile crescent and adaptive filled month grid */
+.weather-symbol.icon-moon > .moon::before,
+.hour-chip .weather-symbol.icon-moon > .moon::before,
+.month-day-cell > .weather-symbol.icon-moon > .moon::before,
+.month-calendar-legend .weather-symbol.icon-moon > .moon::before {
+  right: -13% !important;
+  top: -12% !important;
+  width: 25% !important;
+  height: 25% !important;
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%) !important;
+}
+
+.weather-symbol.icon-moon > .moon::after,
+.hour-chip .weather-symbol.icon-moon > .moon::after,
+.month-day-cell > .weather-symbol.icon-moon > .moon::after,
+.month-calendar-legend .weather-symbol.icon-moon > .moon::after {
+  right: -25% !important;
+  top: 22% !important;
+  width: 17% !important;
+  height: 17% !important;
+  border-radius: 0 !important;
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%) !important;
+}
+
+.month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.055)),
+    rgba(82, 103, 174, 0.54) !important;
+  background-clip: border-box !important;
+  box-shadow:
+    inset 0 0 0 1px rgba(255,255,255,0.16),
+    inset 0 1px 0 rgba(255,255,255,0.12) !important;
+}
+
+.month-calendar-panel .month-calendar-grid {
+  background: transparent !important;
+}
+
+.theme-clear-day .month-calendar-panel,
+.theme-partly .month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.16), rgba(255,255,255,0.060)),
+    rgba(83, 160, 207, 0.48) !important;
+}
+
+.theme-cloudy .month-calendar-panel,
+.theme-fog .month-calendar-panel,
+.theme-cloudy-night .month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.052)),
+    rgba(88, 111, 171, 0.54) !important;
+}
+
+.theme-rain .month-calendar-panel,
+.theme-thunder .month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.048)),
+    rgba(67, 92, 151, 0.58) !important;
+}
+
+.theme-clear-night .month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.045)),
+    rgba(48, 69, 139, 0.58) !important;
+}
+
+.theme-snow .month-calendar-panel {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.070)),
+    rgba(105, 146, 198, 0.48) !important;
+}
+
+@media (max-width: 760px) {
+  .hour-chip .weather-symbol.icon-moon > .moon,
+  .month-day-cell > .weather-symbol.icon-moon > .moon {
+    width: 33% !important;
+    height: 33% !important;
+    box-shadow: -3.1px 1.1px 0 0 rgba(255, 255, 255, 0.96) !important;
+  }
+
+  .hour-chip .weather-symbol.icon-moon > .moon::before,
+  .month-day-cell > .weather-symbol.icon-moon > .moon::before {
+    right: -14% !important;
+    top: -12% !important;
+    width: 24% !important;
+    height: 24% !important;
+  }
+
+  .hour-chip .weather-symbol.icon-moon > .moon::after,
+  .month-day-cell > .weather-symbol.icon-moon > .moon::after {
+    right: -25% !important;
+    top: 22% !important;
+    width: 16% !important;
+    height: 16% !important;
+  }
+
+  .month-calendar-panel .month-calendar-grid,
+  .month-calendar-panel .month-calendar-legend {
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+}
+
+/* v29e: flush month-grid fill and centered sunrise chip */
+.month-calendar-panel {
+  padding-top: 0 !important;
+}
+
+.month-calendar-panel .month-calendar-grid {
+  margin-top: 0 !important;
+  padding-top: 12px !important;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.045)),
+    rgba(82, 103, 174, 0.54) !important;
+}
+
+.theme-clear-day .month-calendar-panel .month-calendar-grid,
+.theme-partly .month-calendar-panel .month-calendar-grid {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.16), rgba(255,255,255,0.060)),
+    rgba(83, 160, 207, 0.48) !important;
+}
+
+.theme-cloudy .month-calendar-panel .month-calendar-grid,
+.theme-fog .month-calendar-panel .month-calendar-grid,
+.theme-cloudy-night .month-calendar-panel .month-calendar-grid {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.13), rgba(255,255,255,0.052)),
+    rgba(88, 111, 171, 0.54) !important;
+}
+
+.theme-rain .month-calendar-panel .month-calendar-grid,
+.theme-thunder .month-calendar-panel .month-calendar-grid {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.048)),
+    rgba(67, 92, 151, 0.58) !important;
+}
+
+.theme-clear-night .month-calendar-panel .month-calendar-grid {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.12), rgba(255,255,255,0.045)),
+    rgba(48, 69, 139, 0.58) !important;
+}
+
+.theme-snow .month-calendar-panel .month-calendar-grid {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.070)),
+    rgba(105, 146, 198, 0.48) !important;
+}
+
+.hour-chip.sunrise-chip {
+  text-align: center !important;
+  justify-items: center !important;
+}
+
+.hour-chip.sunrise-chip > span,
+.hour-chip.sunrise-chip > .weather-symbol,
+.hour-chip.sunrise-chip > b,
+.hour-chip.sunrise-chip > small {
+  transform: translateX(-2px) !important;
+}
+
+@media (max-width: 760px) {
+  .month-calendar-panel .month-calendar-grid {
+    padding-top: 10px !important;
+  }
+}
